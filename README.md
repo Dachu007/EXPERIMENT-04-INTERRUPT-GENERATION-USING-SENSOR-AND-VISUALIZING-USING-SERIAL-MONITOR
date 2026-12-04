@@ -170,6 +170,9 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
  
  ## Circuit board :
   <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/1b1334cf-9655-42b0-8dbd-91a3cd2931eb" />
+
+  <img width="1150" height="293" alt="iot4" src="https://github.com/user-attachments/assets/c31d8442-7caa-4fa4-9be6-ecb40c7a4134" />
+
  
  
 ## Result :
